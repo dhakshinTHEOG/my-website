@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>calories finder.07</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>calories finder.07</h1>
+    <p>Enter your name and the foods you ate for each meal. Press Enter to jump to the next capsule.</p>
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" placeholder="Enter your name" />
+
+    <div class="meal-card">
+      <h2>Breakfast</h2>
+      <textarea id="breakfast" placeholder="Food and calories, one item per line. Example: Eggs - 150"></textarea>
+    </div>
+
+    <div class="meal-card">
+      <h2>Lunch</h2>
+      <textarea id="lunch" placeholder="Food and calories, one item per line. Example: Salad - 200"></textarea>
+    </div>
+
+    <div class="meal-card">
+      <h2>Snacks</h2>
+      <textarea id="snacks" placeholder="Food and calories, one item per line. Example: Apple - 95"></textarea>
+    </div>
+
+    <div class="meal-card">
+      <h2>Dinner</h2>
+      <textarea id="dinner" placeholder="Food and calories, one item per line. Example: Rice - 220"></textarea>
+    </div>
+
+    <button id="calculateButton">Calculate Total Calories</button>
+
+    <div id="result" class="result hidden">
+      <h3>Hi <span id="displayName"></span>!</h3>
+      <p>You consumed <strong><span id="totalCalories">0</span> calories</strong> today.</p>
+      <div class="summary">
+        <p><strong>Breakfast:</strong> <span id="breakfastCalories">0</span></p>
+        <p><strong>Lunch:</strong> <span id="lunchCalories">0</span></p>
+        <p><strong>Snacks:</strong> <span id="snacksCalories">0</span></p>
+        <p><strong>Dinner:</strong> <span id="dinnerCalories">0</span></p>
+      </div>
+      <div class="meal-items">
+        <h4>Estimated meal details</h4>
+        <div class="meal-detail-group">
+          <pre id="breakfastDetail" class="detail-lines"></pre>
+        </div>
+        <div class="meal-detail-group">
+          <pre id="lunchDetail" class="detail-lines"></pre>
+        </div>
+        <div class="meal-detail-group">
+          <pre id="snacksDetail" class="detail-lines"></pre>
+        </div>
+        <div class="meal-detail-group">
+          <pre id="dinnerDetail" class="detail-lines"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
